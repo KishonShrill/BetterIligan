@@ -77,5 +77,20 @@
   "fetchingWeather": "Nagkuha sa datos sa panahon...",
   "unableToLoadWeather": "Dili ma-load ang panahon",
   "offlineDataNote": "Nagtan-aw sa offline nga datos • Pag-klik para sa mga detalye",
-  "sevenDayNote": "Pag-klik aron makita ang 7 ka adlaw nga forecast →"
+  "sevenDayNote": "Pag-klik aron makita ang 7 ka adlaw nga forecast →",
+  "electricityRateHistory": "Kasaysayan sa Rate sa Kuryente",
+  "currentRate": "Kasamtangang Rate",
+  "perKwh": "kada kWh",
+  "showGraph": "Ipakita ang Graph",
+  "showTable": "Ipakita ang Talaan",
+  "highestRate": "Pinakataas nga Rate",
+  "lowestRate": "Pinakaubos nga Rate",
+  "averageRate": "Kasagaran nga Rate",
+  "yoyChange": "Pagbag-o Tuig-sa-Tuig",
+  "allYears": "Tanang Tuig",
+  "month": "Bulan",
+  "rate": "Rate",
+  "reference": "Reperensya",
+  "viewSource": "Tan-awa ang gigikanan",
+  "asOf": "hangtod"
 }

@@ -77,5 +77,20 @@
   "fetchingWeather": "Fetching weather data...",
   "unableToLoadWeather": "Unable to load weather",
   "offlineDataNote": "Viewing offline data • Click for details",
-  "sevenDayNote": "Click to view 7-day forecast →"
+  "sevenDayNote": "Click to view 7-day forecast →",
+  "electricityRateHistory": "Electricity Rate History",
+  "currentRate": "Current Rate",
+  "perKwh": "per kWh",
+  "showGraph": "Show Graph",
+  "showTable": "Show Table",
+  "highestRate": "Highest Rate",
+  "lowestRate": "Lowest Rate",
+  "averageRate": "Average Rate",
+  "yoyChange": "Year-over-Year Change",
+  "allYears": "All Years",
+  "month": "Month",
+  "rate": "Rate",
+  "reference": "Reference",
+  "viewSource": "View source",
+  "asOf": "as of"
 }

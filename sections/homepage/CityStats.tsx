@@ -14,6 +14,7 @@ import {
 import Section from "@/components/ui/Section";
 import { Text } from "@/components/ui/Text";
 import Button3D from "@/components/ui/Button3D";
+import ElectricityRateCard from "@/components/ElectricityRateCard";
 import { useTranslation } from "react-i18next";
 import "@/translation/i18n";
 
@@ -136,6 +137,11 @@ export default function CityStatsSummary() {
             </div>
           );
         })}
+      </div>
+
+      {/* Electricity Rate Visualization */}
+      <div className="mb-8 md:mb-10">
+        <ElectricityRateCard />
       </div>
 
       {/* Quick Historic Fact Banner */}
