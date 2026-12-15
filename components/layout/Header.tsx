@@ -234,7 +234,7 @@ export default function Header({ className }: ClassName) {
 
             {/* ===== RIGHT SIDE ACTIONS ===== */}
             <div className="flex items-center gap-4">
-              <div className="flex items-center rounded-full border border-slate-200 bg-slate-100 p-1">
+              <div className="flex items-center rounded-full border border-slate-200 bg-slate-100 p-1 max-sm:hidden">
                 <button
                   onClick={() => changeLanguage("en")}
                   className={`rounded-full px-3 py-1 text-xs font-semibold transition-colors ${

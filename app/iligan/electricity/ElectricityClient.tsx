@@ -17,13 +17,13 @@ import { formatPesos } from "@/utils/fareCalculator";
 // --- CONFIGURATION ---
 // Change these values whenever you update the rates!
 export const ILPI_DATA = {
-  rate: 13.9845,
-  lastUpdated: "2026-11-20", // Use YYYY-MM-DD format
+  rate: 13.5167,
+  lastUpdated: "2026-12-15", // Use YYYY-MM-DD format
 };
 
 export default function ElectricityClient() {
   const facebookElectricityPriceLink =
-    "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Filiganlight%2Fposts%2Fpfbid02o5hU4u7G9MD3Hczy8mweMCkYhUZ6uFQYL57oUpSMYv5z3mQrgL3SZjW26fNeYJKZl&show_text=true&width=500";
+    "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Filiganlight%2Fposts%2Fpfbid0fCtU4gZLxH73Xc3VKT7cwbXRn3Yf9kFvuEzrQ28Xr2rrGT22BXtqK3EmspRDu4VYl&show_text=true&width=500";
   const electricityReferences = [
     {
       title: "Official Website of Iligan Light & Power, Inc. (ILPI)",
