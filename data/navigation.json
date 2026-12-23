@@ -97,6 +97,11 @@
         "href": "/transparency/budget"
       },
       {
+        "name": "Audit Opinions",
+        "description": "What state auditors said about the city's accounts each year since 2008.",
+        "href": "/transparency/audits"
+      },
+      {
         "name": "City Resolutions",
         "description": "Browse resolutions and ordinances passed by the Sangguniang Panlungsod.",
         "href": "/transparency/resolutions"

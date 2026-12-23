@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/travel/transportation/kalesa", freq: "monthly", prio: 0.8 },
     { path: "/travel/waterfalls", freq: "monthly", prio: 0.8 },
     { path: "/transparency/budget", freq: "monthly", prio: 0.8 },
+    { path: "/transparency/audits", freq: "yearly", prio: 0.8 },
     { path: "/transparency/resolutions", freq: "monthly", prio: 0.8 },
     { path: "/transparency/executive-orders", freq: "monthly", prio: 0.8 },
     { path: "/transparency/bids", freq: "monthly", prio: 0.8 },
