@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/bangon-iligan", freq: "daily", prio: 0.9 },
     { path: "/iligan/city-stats", freq: "weekly", prio: 0.8 },
     { path: "/iligan/electricity", freq: "monthly", prio: 0.8 },
+    { path: "/iligan/water", freq: "daily", prio: 0.8 },
     { path: "/iligan/city-officials", freq: "monthly", prio: 0.8 },
     { path: "/iligan/barangays", freq: "monthly", prio: 0.8 },
     { path: "/assistance", freq: "weekly", prio: 0.8 },
