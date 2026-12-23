@@ -99,7 +99,7 @@ export default function TopBanner({ className }: ClassName) {
           </a>
           <span className="mx-1 hidden text-slate-300 sm:inline">·</span>
           <a
-            href="tel:09171234567"
+            href="tel:09977262692"
             className="hover:text-primary-600 hidden text-slate-600 sm:inline"
           >
             CDRRMO Iligan
