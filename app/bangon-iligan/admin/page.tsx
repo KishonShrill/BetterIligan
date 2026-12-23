@@ -13,6 +13,7 @@ import {
   CheckCircle2,
   Trash2,
   BookOpen,
+  Droplets,
 } from "lucide-react";
 import { isAdmin } from "@/lib/bangonAuth";
 import {
@@ -86,6 +87,12 @@ export default async function AdminPage() {
             >
               <BookOpen className="h-4 w-4" /> Docs
             </a>
+            <Link
+              href="/bangon-iligan/admin/water"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+            >
+              <Droplets className="h-4 w-4" /> Water
+            </Link>
             <form action={adminLogout}>
               <button className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-semibold text-slate-600 hover:bg-slate-50">
                 <LogOut className="h-4 w-4" /> Sign out
