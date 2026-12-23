@@ -61,6 +61,19 @@
     },
     "sourceReport": "Commission on Audit, 2025 Annual Financial Report for Local Governments, Volume II",
     "sourceMirror": "BetterGov.ph Audits: Iligan City (copies of the audit reports and national counts)",
-    "disclaimer": "Opinions and reasons were read from the Commission on Audit’s Annual Financial Reports for 2008 to 2025. National counts are from BetterGov.ph."
+    "disclaimer": "Opinions and reasons were read from the Commission on Audit’s Annual Financial Reports for 2008 to 2025. National counts are from BetterGov.ph.",
+    "followUpTitle": "Did the city fix what they asked?",
+    "followUpIntro": "Much more than a few years ago. In 2022, 28 of the auditors’ 361 past requests were fully done. In 2025, it was 225 of 359.",
+    "followUpStatus": {
+      "not": "Not done",
+      "partial": "Partly done",
+      "full": "Fully done"
+    },
+    "followUpLabel": "{{year}}: {{full}} of {{total}} requests fully done. Opens the audit report.",
+    "followUpBlankLabel": "{{year}}: no figures in the report. Opens the audit report.",
+    "followUpTotal": "of {{total}}",
+    "followUpBlank": "blank",
+    "followUpNote": "Each column is one year’s report, checking requests from earlier years. Since 2023 the reports no longer count “partly done”, so some of the rise may come from how it is counted. The 2010 table is blank in the report, and 2013 repeats the 2012 figures.",
+    "followUpRegion": "In 2025, Iligan had fully done 63%, the highest share among the nine cities in Northern Mindanao."
   }
 }

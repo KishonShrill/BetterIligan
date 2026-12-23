@@ -25,8 +25,28 @@ export const AuditFindingSchema = z.object({
   quote: z.string().min(1),
 });
 
+// How many of the auditors' earlier recommendations the city had carried out
+export const AuditFollowUpSchema = z.object({
+  year: z.number().int(),
+  url: z.url(),
+  // null: the table is blank in the report
+  counts: z
+    .object({
+      total: z.number().int().positive(),
+      full: z.number().int().nonnegative(),
+      // null: reports since 2023 have no "partially implemented" column
+      partial: z.number().int().nonnegative().nullable(),
+      not: z.number().int().nonnegative(),
+    })
+    .refine((c) => c.full + (c.partial ?? 0) + c.not === c.total, {
+      message: "Counts must add up to the total",
+    })
+    .nullable(),
+});
+
 export const AuditsSchema = z.object({
   years: z.array(AuditYearSchema).min(1),
+  followUp: z.object({ years: z.array(AuditFollowUpSchema).min(1) }),
   latest: z.object({
     year: z.number().int(),
     url: z.url(),

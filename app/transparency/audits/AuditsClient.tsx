@@ -30,11 +30,16 @@ const TAG_COLORS: Record<AuditYear["opinion"], string> = {
   adverse: "bg-red-600",
   disclaimer: "bg-red-600",
 };
+const STATUS_COLORS = {
+  not: "bg-slate-200",
+  partial: "bg-emerald-200",
+  full: "bg-emerald-700",
+};
 const TAG_SHAPE = "[clip-path:polygon(0_0,100%_0,100%_100%,50%_84%,0_100%)]";
 
 export default function AuditsClient({ data, reasons }: AuditsClientProps) {
   const { t } = useTranslation("transparency");
-  const { years, latest, national } = data;
+  const { years, latest, followUp, national } = data;
   const percent = (count: number) => Math.round((count / national.total) * 100);
   const qualified = percent(national.qualified);
   const clean = percent(national.unmodified);
@@ -187,6 +192,93 @@ export default function AuditsClient({ data, reasons }: AuditsClientProps) {
               </article>
             ))}
           </div>
+        </section>
+
+        <section>
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+            {t("audits.followUpTitle")}
+          </h2>
+          <p className="mt-2 mb-6 max-w-2xl text-slate-600">
+            {t("audits.followUpIntro")}
+          </p>
+          <div className={cn(grid, "items-end")} style={columns}>
+            <ul className="col-span-full mb-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-700 md:col-span-1 md:mb-9 md:block md:space-y-2">
+              {(["not", "partial", "full"] as const).map((status) => (
+                <li key={status} className="flex items-center gap-2">
+                  <span
+                    aria-hidden="true"
+                    className={cn("h-3.5 w-3.5 rounded", STATUS_COLORS[status])}
+                  />
+                  {t(`audits.followUpStatus.${status}`)}
+                </li>
+              ))}
+            </ul>
+            {followUp.years.map(({ year, url, counts }) => {
+              const share = (count: number) =>
+                counts ? (count / counts.total) * 100 : 0;
+              return (
+                <div key={year} className="text-center">
+                  <p
+                    aria-hidden="true"
+                    className="mb-1.5 text-xs font-bold text-emerald-700 md:text-sm"
+                  >
+                    {counts && Math.round(share(counts.full))}
+                    {counts && <span className="hidden md:inline">%</span>}
+                  </p>
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={
+                      counts
+                        ? t("audits.followUpLabel", {
+                            year,
+                            full: counts.full,
+                            total: counts.total,
+                          })
+                        : t("audits.followUpBlankLabel", { year })
+                    }
+                    className={cn(
+                      "flex h-52 flex-col justify-end overflow-hidden rounded-md",
+                      counts
+                        ? STATUS_COLORS.not
+                        : "border-2 border-dashed border-slate-400",
+                    )}
+                  >
+                    {counts && (
+                      <>
+                        <span
+                          className={cn("block", STATUS_COLORS.partial)}
+                          style={{ height: `${share(counts.partial ?? 0)}%` }}
+                        />
+                        <span
+                          className={cn("block", STATUS_COLORS.full)}
+                          style={{ height: `${share(counts.full)}%` }}
+                        />
+                      </>
+                    )}
+                  </a>
+                  <p
+                    aria-hidden="true"
+                    className="mt-2 text-[11px] leading-tight text-slate-600 md:text-[13px]"
+                  >
+                    ’{String(year).slice(2)}
+                    <span className="hidden text-slate-500 md:block">
+                      {counts
+                        ? t("audits.followUpTotal", { total: counts.total })
+                        : t("audits.followUpBlank")}
+                    </span>
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-4 text-sm text-slate-500">
+            {t("audits.followUpNote")}
+          </p>
+          <p className="mt-3 text-sm text-slate-500">
+            {t("audits.followUpRegion")}
+          </p>
         </section>
 
         <section>

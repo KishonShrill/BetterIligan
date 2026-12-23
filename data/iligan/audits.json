@@ -154,5 +154,184 @@
     "total": 1707,
     "qualified": 1399,
     "unmodified": 273
+  },
+  "followUp": {
+    "years": [
+      {
+        "year": 2008,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2008_Volume_III.pdf#page=249",
+        "counts": {
+          "total": 11,
+          "full": 8,
+          "partial": 2,
+          "not": 1
+        }
+      },
+      {
+        "year": 2009,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2009_Volume_III.pdf#page=315",
+        "counts": {
+          "total": 21,
+          "full": 14,
+          "partial": 3,
+          "not": 4
+        }
+      },
+      {
+        "year": 2010,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2010_Volume_III.pdf#page=378",
+        "counts": null
+      },
+      {
+        "year": 2011,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2011_Volume_III-B.pdf#page=413",
+        "counts": {
+          "total": 32,
+          "full": 9,
+          "partial": 9,
+          "not": 14
+        }
+      },
+      {
+        "year": 2012,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2012_Volume_III.pdf#page=422",
+        "counts": {
+          "total": 32,
+          "full": 9,
+          "partial": 14,
+          "not": 9
+        }
+      },
+      {
+        "year": 2013,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2013_Volume_III.pdf#page=551",
+        "counts": {
+          "total": 32,
+          "full": 9,
+          "partial": 14,
+          "not": 9
+        }
+      },
+      {
+        "year": 2014,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2014_Volume_II.pdf#page=234",
+        "counts": {
+          "total": 16,
+          "full": 4,
+          "partial": 7,
+          "not": 5
+        }
+      },
+      {
+        "year": 2015,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2015_Volume_II.pdf#page=286",
+        "counts": {
+          "total": 17,
+          "full": 5,
+          "partial": 9,
+          "not": 3
+        }
+      },
+      {
+        "year": 2016,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2016_Volume_II.pdf#page=228",
+        "counts": {
+          "total": 27,
+          "full": 8,
+          "partial": 14,
+          "not": 5
+        }
+      },
+      {
+        "year": 2017,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2017_Volume_II.pdf#page=552",
+        "counts": {
+          "total": 43,
+          "full": 5,
+          "partial": 34,
+          "not": 4
+        }
+      },
+      {
+        "year": 2018,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2018_Volume_II.pdf#page=525",
+        "counts": {
+          "total": 69,
+          "full": 21,
+          "partial": 28,
+          "not": 20
+        }
+      },
+      {
+        "year": 2019,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2019_Volume_II.pdf#page=510",
+        "counts": {
+          "total": 66,
+          "full": 5,
+          "partial": 44,
+          "not": 17
+        }
+      },
+      {
+        "year": 2020,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2020_Volume_II.pdf#page=673",
+        "counts": {
+          "total": 89,
+          "full": 7,
+          "partial": 62,
+          "not": 20
+        }
+      },
+      {
+        "year": 2021,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2021_Volume_II.pdf#page=612",
+        "counts": {
+          "total": 202,
+          "full": 17,
+          "partial": 34,
+          "not": 151
+        }
+      },
+      {
+        "year": 2022,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2022_Volume_II.pdf#page=594",
+        "counts": {
+          "total": 361,
+          "full": 28,
+          "partial": 79,
+          "not": 254
+        }
+      },
+      {
+        "year": 2023,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2023_Volume_II.pdf#page=547",
+        "counts": {
+          "total": 437,
+          "full": 191,
+          "partial": null,
+          "not": 246
+        }
+      },
+      {
+        "year": 2024,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2024_Volume_II.pdf#page=697",
+        "counts": {
+          "total": 482,
+          "full": 282,
+          "partial": null,
+          "not": 200
+        }
+      },
+      {
+        "year": 2025,
+        "url": "https://audits-assets.bettergov.ph/pdfs/lgu/2025_Volume_II.pdf#page=585",
+        "counts": {
+          "total": 359,
+          "full": 225,
+          "partial": null,
+          "not": 134
+        }
+      }
+    ]
   }
 }
