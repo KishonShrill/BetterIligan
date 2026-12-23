@@ -7,6 +7,7 @@ import LanguageProvider from "@/translation/LanguageProvider";
 import Header from "@/components/layout/Header";
 import TopBanner from "@/components/layout/TopBanner";
 import Footer from "@/components/layout/Footer";
+import OfflineSupport from "@/components/layout/OfflineSupport";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 
 export const metadata: Metadata = {
@@ -50,6 +51,7 @@ export default function RootLayout({
     >
       <body className="flex min-h-full flex-col from-slate-50">
         <LanguageProvider>
+          <OfflineSupport />
           <TopBanner />
           <Header />
           <ScrollToTop />

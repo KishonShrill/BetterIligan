@@ -72,7 +72,11 @@ export default function DisasterPage() {
           <p>
             Community-maintained — <strong>not an official LGU channel</strong>.
             In an emergency, always follow the Iligan City CDRRMO and your
-            barangay officials. Every number lists its source and verify date.
+            barangay officials. Every number lists its source and verify date.{" "}
+            <a href="/offline" className="font-semibold underline">
+              Open the short version that works without internet
+            </a>
+            .
           </p>
         </div>
 
