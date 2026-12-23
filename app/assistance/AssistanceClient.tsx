@@ -56,7 +56,7 @@ const REFERENCES = [
   },
   {
     title: "DSWD – AICS (Assistance to Individuals in Crisis Situations)",
-    url: "https://aics.dswd.gov.ph/educational-assistance/",
+    url: "https://crisis-intervention.dswd.gov.ph/aics-program/",
   },
 ];
 
