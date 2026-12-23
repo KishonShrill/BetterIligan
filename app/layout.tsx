@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   other: {
     "fb:app_id": "1036061575471786",
-    "og:logo": "https://betteriligancity.org/icon.png",
+    "og:logo": "https://betteriligancity.org/icon.svg",
   },
   alternates: {
     canonical: "/",
