@@ -75,6 +75,7 @@ const sections: SitemapSection[] = [
     links: [
       { label: "Transparency Overview", href: "/transparency" },
       { label: "Budget & Finances", href: "/transparency/budget" },
+      { label: "Audit Opinions", href: "/transparency/audits" },
       { label: "Executive Orders", href: "/transparency/executive-orders" },
       { label: "Bids & Procurement", href: "/transparency/bids" },
       {

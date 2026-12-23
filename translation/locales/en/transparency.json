@@ -3,5 +3,64 @@
   "fiscalAccountability": "Fiscal Accountability",
   "title": "Transparency",
   "description": "Fiscal accountability and governance documents for Iligan City — budget reports and more as they become available.",
-  "directories": "Directories"
+  "directories": "Directories",
+  "audits": {
+    "back": "Transparency",
+    "title": "Did the auditors trust Iligan’s books?",
+    "description": "With exceptions, every year since {{year}}. State auditors accepted the city’s accounts each time, except for the parts they listed.",
+    "shelfLabel": "Audit opinion for each year and the accounts the auditors named",
+    "tag": "A tag means the books were accepted with exceptions",
+    "bookLabel": "{{year}}: {{opinion}}. Opens the audit report.",
+    "opinions": {
+      "qualified": "accepted with exceptions",
+      "unmodified": "clean",
+      "adverse": "not accepted",
+      "disclaimer": "no opinion given"
+    },
+    "reasons": {
+      "property": "Property and land",
+      "advances": "Cash advances",
+      "bank": "Money in the bank",
+      "inventory": "Supplies",
+      "other": "Other accounts",
+      "transfers": "Funds passed on"
+    },
+    "count": "{{flagged}} of {{total}} years",
+    "note": "Dashed circles: the 2013 report gives no reasons, and the 2017 report only says “the balances of some accounts”. Tap a book to open that year’s page in the audit report. The six groups are ours, based on the reasons in each report.",
+    "latestTitle": "What they flagged in {{year}}",
+    "latestIntro": "“Doubtful” means the auditors could not confirm the number. It does not mean money was stolen.",
+    "quoteLabel": "Read the auditors’ words",
+    "findings": {
+      "property": {
+        "account": "property and equipment",
+        "title": "The property list does not match the books",
+        "text": "The yearly count of city property was not fully matched to the accounts. Some land is recorded at ₱1 a parcel, and ₱294.9 million of land remains untitled."
+      },
+      "bank": {
+        "account": "cash in bank",
+        "title": "Online payments could not be checked",
+        "text": "The auditors did not receive the contract with the payment company, the records behind e-collections, or access to the linked system."
+      },
+      "payables": {
+        "account": "unpaid bills",
+        "title": "Some bills have waited a long time",
+        "text": "₱62 million of what the city owes is long overdue and still unsettled."
+      },
+      "supplies": {
+        "account": "supplies in stock",
+        "title": "The supply records did not follow the rules",
+        "text": "Because of this, the auditors could not rely on the total."
+      }
+    },
+    "nationalTitle": "Iligan is not unusual",
+    "nationalIntro": "Opinions on {{total}} provinces, cities and towns in the {{year}} report.",
+    "nationalNote": "{{qualified}}% were accepted with exceptions and {{clean}}% were clean. The last {{rest}}% got a more serious opinion, or have none listed.",
+    "meanings": {
+      "qualified": "The report calls this a “qualified” opinion. The accounts are fair overall, apart from the problems named.",
+      "unmodified": "The report calls this “unmodified”. The auditors found nothing big enough to list as an exception."
+    },
+    "sourceReport": "Commission on Audit, 2025 Annual Financial Report for Local Governments, Volume II",
+    "sourceMirror": "BetterGov.ph Audits: Iligan City (copies of the audit reports and national counts)",
+    "disclaimer": "Opinions and reasons were read from the Commission on Audit’s Annual Financial Reports for 2008 to 2025. National counts are from BetterGov.ph."
+  }
 }
