@@ -15,6 +15,8 @@ import transparencyEn from "./locales/en/transparency.json";
 import transparencyCeb from "./locales/ceb/transparency.json";
 import governmentEn from "./locales/en/government.json";
 import governmentCeb from "./locales/ceb/government.json";
+// No Cebuano file yet: i18next falls back to English until one is written.
+import waterEn from "./locales/en/water.json";
 
 const resources = {
   en: {
@@ -25,6 +27,7 @@ const resources = {
     services: servicesEn,
     transparency: transparencyEn,
     government: governmentEn,
+    water: waterEn,
   },
   ceb: {
     home: homeCeb,
@@ -52,6 +55,7 @@ if (!i18n.isInitialized) {
       "services",
       "transparency",
       "government",
+      "water",
     ],
     defaultNS: "home",
     interpolation: {

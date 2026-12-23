@@ -35,6 +35,11 @@
         "href": "/iligan/electricity"
       },
       {
+        "name": "Water Outage Map",
+        "description": "Barangays with no water right now, from reports by residents.",
+        "href": "/iligan/water"
+      },
+      {
         "name": "Disaster Preparedness Hub",
         "description": "Emergency hotlines and typhoon, flood, and earthquake preparedness guides for Iligan City.",
         "href": "/disaster"

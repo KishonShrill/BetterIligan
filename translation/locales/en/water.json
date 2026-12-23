@@ -1,0 +1,103 @@
+{
+  "title": "Water outage map",
+  "description": "See which barangays have no water right now, from reports by residents.",
+  "back": "Iligan City",
+  "notOfficial": "These are reports from residents, not official status from the water provider.",
+  "officialPage": "Iligan City Waterworks System advisories (Facebook)",
+  "sampleBanner": "Sample data. These reports are made up for testing.",
+  "loadError": "Reports could not be loaded. This does not mean the water is fine. Please try again later.",
+  "summary": {
+    "no_water_one": "{{count}} barangay reports no water",
+    "no_water_other": "{{count}} barangays report no water",
+    "low_pressure_one": "{{count}} low pressure",
+    "low_pressure_other": "{{count}} low pressure",
+    "water_back_one": "{{count}} water is back",
+    "water_back_other": "{{count}} water is back",
+    "none": "No reports in the last 24 hours",
+    "noneHint": "This does not mean the water is fine. Nobody has reported yet."
+  },
+  "status": {
+    "no_water": "No water",
+    "low_pressure": "Low pressure",
+    "water_back": "Water is back",
+    "none": "No recent reports"
+  },
+  "unconfirmed": "Unconfirmed",
+  "reports_one": "{{count}} report",
+  "reports_other": "{{count}} reports",
+  "latest": "latest {{ago}}",
+  "lastReport": "Last report {{ago}}",
+  "since": {
+    "started": "Started about {{ago}}",
+    "reported": "First reported {{ago}}"
+  },
+  "backSince": {
+    "started": "Back since about {{ago}}",
+    "reported": "First reported back {{ago}}"
+  },
+  "disputed": "A newer report says: {{status}}",
+  "noteFrom": "Note from a resident, {{ago}}",
+  "ago": {
+    "now": "just now",
+    "minutes_one": "{{count}} minute ago",
+    "minutes_other": "{{count}} minutes ago",
+    "hours_one": "{{count}} hour ago",
+    "hours_other": "{{count}} hours ago",
+    "days_one": "{{count}} day ago",
+    "days_other": "{{count}} days ago"
+  },
+  "map": {
+    "label": "Map of Iligan barangays by water status. The list below has the same information.",
+    "city": "City centre",
+    "all": "Whole city",
+    "hint": "Tap a barangay to see its reports. A dashed outline means unconfirmed."
+  },
+  "list": {
+    "title": "All barangays",
+    "search": "Find your barangay",
+    "noMatch": "No barangay with that name.",
+    "none": "No recent reports",
+    "noneHint": "We do not know the water status here.",
+    "report": "Report",
+    "reportFor": "Report for {{name}}"
+  },
+  "form": {
+    "open": "Report water status",
+    "title": "Report water status",
+    "close": "Close",
+    "barangay": "Barangay",
+    "choose": "Choose your barangay",
+    "status": "What is happening?",
+    "started": "When did it start?",
+    "optional": "optional",
+    "notSure": "Not sure",
+    "hours_one": "About {{count}} hour ago",
+    "hours_other": "About {{count}} hours ago",
+    "days_one": "About {{count}} day ago",
+    "days_other": "About {{count}} days ago",
+    "note": "Short note",
+    "noteHint": "Do not write names, phone numbers or addresses. A moderator checks notes before they show.",
+    "submit": "Send report",
+    "sending": "Sending…",
+    "thanks": "Thank you. Your report is on the map.",
+    "thanksNote": "Your note will show after a moderator checks it.",
+    "sampleOff": "Reporting is off while sample data is shown."
+  },
+  "errors": {
+    "barangay": "Choose a barangay from the list.",
+    "status": "Choose what is happening.",
+    "started": "Choose a start time from the list.",
+    "noteLong": "Please keep the note under 140 characters.",
+    "notePersonal": "Please remove phone numbers, email addresses and links from the note.",
+    "tooMany": "Too many reports from your connection. Please try again later.",
+    "captcha": "Please complete the CAPTCHA and try again.",
+    "generic": "The report was not sent. Please try again."
+  },
+  "how": {
+    "title": "How this works",
+    "expiry": "A report counts for 24 hours. Supply can change within a day, so older reports are dropped. Report again if the water is still out.",
+    "confirm": "One report is shown as unconfirmed. Two or more from different connections confirm it.",
+    "privacy": "We do not ask for your name or address. To stop spam, we keep a scrambled code of your connection. After 48 hours it is removed when the next report comes in."
+  },
+  "sources": "Barangay outlines: NAMRIA and PSA through OCHA COD-AB (CC BY 3.0 IGO), simplified."
+}
