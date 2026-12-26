@@ -1,0 +1,715 @@
+[
+  {
+    "no": 1,
+    "name": "Aciclovir (Acyclovir)",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 2,
+    "name": "Albendazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 3,
+    "name": "Amoxicillin",
+    "group": "anti-infectives",
+    "brands": ["Amoxil"]
+  },
+  {
+    "no": 4,
+    "name": "Amoxicillin + Clavulanic Acid (Co-amoxiclav)",
+    "group": "anti-infectives",
+    "brands": ["Augmentin"]
+  },
+  {
+    "no": 5,
+    "name": "Azithromycin",
+    "group": "anti-infectives",
+    "brands": ["Zithromax"]
+  },
+  {
+    "no": 6,
+    "name": "Cefixime",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 7,
+    "name": "Cefuroxime",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 8,
+    "name": "Ciprofloxacin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 9,
+    "name": "Clarithromycin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 10,
+    "name": "Clindamycin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 11,
+    "name": "Clotrimazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 12,
+    "name": "Cloxacillin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 13,
+    "name": "Doxycycline",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 14,
+    "name": "Entecavir",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 15,
+    "name": "Erythromycin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 16,
+    "name": "Fluconazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 17,
+    "name": "Ketoconazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 18,
+    "name": "Mebendazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 19,
+    "name": "Metronidazole",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 20,
+    "name": "Nitrofurantoin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 21,
+    "name": "Oseltamivir",
+    "group": "anti-infectives",
+    "brands": ["Tamiflu"]
+  },
+  {
+    "no": 22,
+    "name": "Sulfamethoxazole + Trimethoprim (Co-trimoxazole)",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 23,
+    "name": "Tenofovir Alafenamide Fumarate",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 24,
+    "name": "Tenofovir Disoproxil Fumarate",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 25,
+    "name": "Tobramycin",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 26,
+    "name": "Tobramycin + Dexamethasone",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 27,
+    "name": "Valaciclovir (Valacyclovir)",
+    "group": "anti-infectives"
+  },
+  {
+    "no": 28,
+    "name": "Apixaban",
+    "group": "anti-thrombotics",
+    "brands": ["Eliquis"]
+  },
+  {
+    "no": 29,
+    "name": "Aspirin",
+    "group": "anti-thrombotics",
+    "brands": ["Aspilets"]
+  },
+  {
+    "no": 30,
+    "name": "Clopidogrel",
+    "group": "anti-thrombotics",
+    "brands": ["Plavix"]
+  },
+  {
+    "no": 31,
+    "name": "Rivaroxaban",
+    "group": "anti-thrombotics",
+    "brands": ["Xarelto"]
+  },
+  {
+    "no": 32,
+    "name": "Warfarin",
+    "group": "anti-thrombotics"
+  },
+  {
+    "no": 33,
+    "name": "Amlodipine",
+    "group": "cardiology",
+    "brands": ["Norvasc"]
+  },
+  {
+    "no": 34,
+    "name": "Atenolol",
+    "group": "cardiology"
+  },
+  {
+    "no": 35,
+    "name": "Bisoprolol",
+    "group": "cardiology"
+  },
+  {
+    "no": 36,
+    "name": "Captopril",
+    "group": "cardiology"
+  },
+  {
+    "no": 37,
+    "name": "Carvedilol",
+    "group": "cardiology"
+  },
+  {
+    "no": 38,
+    "name": "Clonidine",
+    "group": "cardiology"
+  },
+  {
+    "no": 39,
+    "name": "Diltiazem",
+    "group": "cardiology"
+  },
+  {
+    "no": 40,
+    "name": "Enalapril",
+    "group": "cardiology"
+  },
+  {
+    "no": 41,
+    "name": "Enalapril + Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 42,
+    "name": "Felodipine",
+    "group": "cardiology"
+  },
+  {
+    "no": 43,
+    "name": "Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 44,
+    "name": "Irbesartan",
+    "group": "cardiology"
+  },
+  {
+    "no": 45,
+    "name": "Irbesartan + Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 46,
+    "name": "Isosorbide Dinitrate",
+    "group": "cardiology"
+  },
+  {
+    "no": 47,
+    "name": "Isosorbide Mononitrate",
+    "group": "cardiology"
+  },
+  {
+    "no": 48,
+    "name": "Losartan",
+    "group": "cardiology",
+    "brands": ["Cozaar"]
+  },
+  {
+    "no": 49,
+    "name": "Losartan + Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 50,
+    "name": "Methyldopa",
+    "group": "cardiology"
+  },
+  {
+    "no": 51,
+    "name": "Metoprolol",
+    "group": "cardiology"
+  },
+  {
+    "no": 52,
+    "name": "Nifedipine",
+    "group": "cardiology"
+  },
+  {
+    "no": 53,
+    "name": "Sacubitril + Valsartan",
+    "group": "cardiology",
+    "brands": ["Entresto"]
+  },
+  {
+    "no": 54,
+    "name": "Spironolactone",
+    "group": "cardiology"
+  },
+  {
+    "no": 55,
+    "name": "Tamsulosin",
+    "group": "cardiology",
+    "brands": ["Harnal"]
+  },
+  {
+    "no": 56,
+    "name": "Telmisartan",
+    "group": "cardiology",
+    "brands": ["Micardis"]
+  },
+  {
+    "no": 57,
+    "name": "Telmisartan + Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 58,
+    "name": "Valsartan",
+    "group": "cardiology",
+    "brands": ["Diovan"]
+  },
+  {
+    "no": 59,
+    "name": "Valsartan + Hydrochlorothiazide",
+    "group": "cardiology"
+  },
+  {
+    "no": 60,
+    "name": "Verapamil",
+    "group": "cardiology"
+  },
+  {
+    "no": 61,
+    "name": "Betamethasone",
+    "group": "dermatologic"
+  },
+  {
+    "no": 62,
+    "name": "Clobetasol",
+    "group": "dermatologic"
+  },
+  {
+    "no": 63,
+    "name": "Cyclosporine",
+    "group": "dermatologic"
+  },
+  {
+    "no": 64,
+    "name": "Hydrocortisone",
+    "group": "dermatologic"
+  },
+  {
+    "no": 65,
+    "name": "Atorvastatin",
+    "group": "endocrine",
+    "brands": ["Lipitor"]
+  },
+  {
+    "no": 66,
+    "name": "Biphasic Isophane Human Insulin 70/30 (Recombinant DNA)",
+    "group": "endocrine"
+  },
+  {
+    "no": 67,
+    "name": "Dapagliflozin",
+    "group": "endocrine",
+    "brands": ["Forxiga"]
+  },
+  {
+    "no": 68,
+    "name": "Fenofibrate",
+    "group": "endocrine"
+  },
+  {
+    "no": 69,
+    "name": "Gliclazide",
+    "group": "endocrine",
+    "brands": ["Diamicron"]
+  },
+  {
+    "no": 70,
+    "name": "Insulin Glargine",
+    "group": "endocrine",
+    "brands": ["Lantus"]
+  },
+  {
+    "no": 71,
+    "name": "Isophane Human Insulin / NPH (Recombinant DNA)",
+    "group": "endocrine"
+  },
+  {
+    "no": 72,
+    "name": "Levothyroxine",
+    "group": "endocrine"
+  },
+  {
+    "no": 73,
+    "name": "Metformin",
+    "group": "endocrine",
+    "brands": ["Glucophage"]
+  },
+  {
+    "no": 74,
+    "name": "Methimazole (Thiamazole)",
+    "group": "endocrine"
+  },
+  {
+    "no": 75,
+    "name": "Propylthiouracil",
+    "group": "endocrine"
+  },
+  {
+    "no": 76,
+    "name": "Regular Insulin",
+    "group": "endocrine"
+  },
+  {
+    "no": 77,
+    "name": "Rosuvastatin",
+    "group": "endocrine",
+    "brands": ["Crestor"]
+  },
+  {
+    "no": 78,
+    "name": "Simvastatin",
+    "group": "endocrine",
+    "brands": ["Zocor"]
+  },
+  {
+    "no": 79,
+    "name": "Ethinylestradiol + Desogestrel",
+    "group": "family-planning"
+  },
+  {
+    "no": 80,
+    "name": "Ethinylestradiol + Levonorgestrel",
+    "group": "family-planning"
+  },
+  {
+    "no": 81,
+    "name": "Ethinylestradiol + Norethisterone",
+    "group": "family-planning"
+  },
+  {
+    "no": 82,
+    "name": "Lynestrenol",
+    "group": "family-planning"
+  },
+  {
+    "no": 83,
+    "name": "Ethambutol",
+    "group": "anti-tb"
+  },
+  {
+    "no": 84,
+    "name": "Isoniazid + Rifampicin",
+    "group": "anti-tb"
+  },
+  {
+    "no": 85,
+    "name": "Isoniazid + Rifampicin + Pyrazinamide",
+    "group": "anti-tb"
+  },
+  {
+    "no": 86,
+    "name": "Isoniazid + Rifampicin + Pyrazinamide + Ethambutol",
+    "group": "anti-tb"
+  },
+  {
+    "no": 87,
+    "name": "Aluminum Hydroxide + Magnesium Hydroxide",
+    "group": "gastrointestinal"
+  },
+  {
+    "no": 88,
+    "name": "Metoclopramide",
+    "group": "gastrointestinal"
+  },
+  {
+    "no": 89,
+    "name": "Omeprazole",
+    "group": "gastrointestinal",
+    "brands": ["Losec"]
+  },
+  {
+    "no": 90,
+    "name": "Oral Rehydration Salts",
+    "group": "gastrointestinal"
+  },
+  {
+    "no": 91,
+    "name": "Zinc",
+    "group": "gastrointestinal"
+  },
+  {
+    "no": 92,
+    "name": "Biperiden",
+    "group": "mental-health"
+  },
+  {
+    "no": 93,
+    "name": "Carbamazepine",
+    "group": "mental-health"
+  },
+  {
+    "no": 94,
+    "name": "Chlorpromazine",
+    "group": "mental-health"
+  },
+  {
+    "no": 95,
+    "name": "Clozapine",
+    "group": "mental-health"
+  },
+  {
+    "no": 96,
+    "name": "Escitalopram",
+    "group": "mental-health"
+  },
+  {
+    "no": 97,
+    "name": "Olanzapine",
+    "group": "mental-health"
+  },
+  {
+    "no": 98,
+    "name": "Risperidone",
+    "group": "mental-health"
+  },
+  {
+    "no": 99,
+    "name": "Sertraline",
+    "group": "mental-health"
+  },
+  {
+    "no": 100,
+    "name": "Valproic Acid (as divalproex sodium)",
+    "group": "mental-health"
+  },
+  {
+    "no": 101,
+    "name": "Alendronate",
+    "group": "musculoskeletal"
+  },
+  {
+    "no": 102,
+    "name": "Allopurinol",
+    "group": "musculoskeletal"
+  },
+  {
+    "no": 103,
+    "name": "Calcium Carbonate + Cholecalciferol (Vitamin D3)",
+    "group": "musculoskeletal"
+  },
+  {
+    "no": 104,
+    "name": "Colchicine",
+    "group": "musculoskeletal"
+  },
+  {
+    "no": 105,
+    "name": "Eperisone",
+    "group": "musculoskeletal"
+  },
+  {
+    "no": 106,
+    "name": "Gabapentin",
+    "group": "nervous-system",
+    "brands": ["Neurontin"]
+  },
+  {
+    "no": 107,
+    "name": "Celecoxib",
+    "group": "pain-relievers",
+    "brands": ["Celebrex"]
+  },
+  {
+    "no": 108,
+    "name": "Diclofenac",
+    "group": "pain-relievers",
+    "brands": ["Voltaren"]
+  },
+  {
+    "no": 109,
+    "name": "Ibuprofen",
+    "group": "pain-relievers",
+    "brands": ["Advil", "Medicol"]
+  },
+  {
+    "no": 110,
+    "name": "Mefenamic Acid",
+    "group": "pain-relievers",
+    "brands": ["Ponstan", "Dolfenal"]
+  },
+  {
+    "no": 111,
+    "name": "Naproxen",
+    "group": "pain-relievers",
+    "brands": ["Flanax"]
+  },
+  {
+    "no": 112,
+    "name": "Paracetamol",
+    "group": "pain-relievers",
+    "brands": ["Biogesic", "Calpol", "Tempra"]
+  },
+  {
+    "no": 113,
+    "name": "Tramadol",
+    "group": "pain-relievers"
+  },
+  {
+    "no": 114,
+    "name": "Budesonide + Formoterol",
+    "group": "respiratory",
+    "brands": ["Symbicort"]
+  },
+  {
+    "no": 115,
+    "name": "Butamirate",
+    "group": "respiratory"
+  },
+  {
+    "no": 116,
+    "name": "Cetirizine",
+    "group": "respiratory",
+    "brands": ["Zyrtec", "Virlix", "Benadryl One"]
+  },
+  {
+    "no": 117,
+    "name": "Chlorphenamine",
+    "group": "respiratory"
+  },
+  {
+    "no": 118,
+    "name": "Diphenhydramine",
+    "group": "respiratory",
+    "brands": ["Benadryl AH"]
+  },
+  {
+    "no": 119,
+    "name": "Fluticasone + Salmeterol",
+    "group": "respiratory",
+    "brands": ["Seretide"]
+  },
+  {
+    "no": 120,
+    "name": "Ipratropium",
+    "group": "respiratory"
+  },
+  {
+    "no": 121,
+    "name": "Ipratropium + Salbutamol",
+    "group": "respiratory"
+  },
+  {
+    "no": 122,
+    "name": "Loratadine",
+    "group": "respiratory",
+    "brands": ["Claritin"]
+  },
+  {
+    "no": 123,
+    "name": "Montelukast",
+    "group": "respiratory",
+    "brands": ["Singulair"]
+  },
+  {
+    "no": 124,
+    "name": "Prednisone",
+    "group": "respiratory"
+  },
+  {
+    "no": 125,
+    "name": "Salbutamol",
+    "group": "respiratory",
+    "brands": ["Ventolin"]
+  },
+  {
+    "no": 126,
+    "name": "Tiotropium",
+    "group": "respiratory",
+    "brands": ["Spiriva"]
+  },
+  {
+    "no": 127,
+    "name": "Vitex Negundo (Lagundi)",
+    "group": "respiratory",
+    "brands": ["Ascof"]
+  },
+  {
+    "no": 128,
+    "name": "Nicotine Gum / Pastille",
+    "group": "smoking-cessation"
+  },
+  {
+    "no": 129,
+    "name": "Folic Acid + Iron (Ferrous)",
+    "group": "supportive"
+  },
+  {
+    "no": 130,
+    "name": "Iron (Ferrous Salt)",
+    "group": "supportive"
+  },
+  {
+    "no": 131,
+    "name": "Prednisolone",
+    "group": "supportive"
+  },
+  {
+    "no": 132,
+    "name": "Topiramate",
+    "group": "supportive"
+  },
+  {
+    "no": 133,
+    "name": "Tranexamic Acid",
+    "group": "supportive"
+  },
+  {
+    "no": 134,
+    "name": "Pneumococcal Polyvalent Vaccine",
+    "group": "vaccine"
+  },
+  {
+    "no": 135,
+    "name": "Human Papillomavirus (HPV) Vaccine (Recombinant)",
+    "group": "vaccine"
+  }
+]

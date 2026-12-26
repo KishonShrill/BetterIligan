@@ -1,0 +1,83 @@
+{
+  "title": "Libre ba ang imong tambal?",
+  "description": "Hangtod ₱20,000 nga tambal kada tuig ang sagot sa PhilHealth para sa matag miyembro ug kwalipikadong dependent. I-type ang ngalan aron masusi.",
+  "switchLanguage": "Read in English",
+  "search": {
+    "label": "Ngalan sa imong tambal",
+    "placeholder": "Pananglitan: Losartan",
+    "clear": "Papasa",
+    "try": "Sulayi:"
+  },
+  "notice": {
+    "startsSoon": "Kini nga listahan sa {{count}} ka tambal magsugod sa Enero 1, 2027. Sa pagkakaron, mas mubo pa ang listahan."
+  },
+  "result": {
+    "onList": "Naa sa libre nga listahan",
+    "brand": "Gibaligya isip: {{brands}}. Siguroha nga pareho ang generic name sa imong kahon, kay ang usa ka brand pwede adunay lain-laing produkto.",
+    "strength": "Dili tanang gramahe o porma ang sagot. Pangutan-a ang klinika bahin sa imoha.",
+    "claim2days": "Kuhaa sulod sa 2 ka adlaw gikan sa pagreseta.",
+    "claim2weeks": "Kuhaa sulod sa 2 ka semana gikan sa pagreseta.",
+    "vaccine": "Wala pa gipahibalo sa PhilHealth kung kanus-a magsugod ang libreng bakuna.",
+    "tb": "Kuhaa sulod sa 2 ka adlaw gikan sa pagreseta. Dili kini makunhod sa imong ₱20,000.",
+    "several": "{{count}} ka tambal ang nakit-an. Tan-awa kung asa ang naa sa imong reseta.",
+    "none": "Wala namo makit-i ang “{{query}}” sa listahan.",
+    "noneHelp": "Susiha ang spelling, o pangitaa ang generic name sa kahon. Pwede sab nimo pangutan-on ang doktor kung naa bay tambal sa listahan nga angay nimo.",
+    "didYouMean": "Kini ba ang imong pasabot:",
+    "insulin": "Dili tanang botika gitugotan nga mohatag og insulin. Tawag una."
+  },
+  "steps": {
+    "title": "Unsaon pagkuha nga libre",
+    "one": {
+      "title": "Magparehistro sa YAKAP clinic",
+      "body": "Dad-a ang imong PhilHealth number ug valid ID. Pwede sab magparehistro sa eGovPH app."
+    },
+    "two": {
+      "title": "Magpakonsulta sa doktor didto",
+      "body": "Pangayo og GAMOT nga reseta. Naa kini espesyal nga code. Dili madawat ang ordinaryong reseta."
+    },
+    "three": {
+      "title": "Dad-a sa botika nga naa sa listahan",
+      "body": "Dad-a ang reseta ug government ID. Kung dili ka makaadto, pwede ang usa nga nagpuyo uban nimo ang mokuha. Dad-a ang ID ninyong duha, ug pangutan-a ang botika kung kinahanglan ba og sulat."
+    }
+  },
+  "cost": {
+    "title": "Naa ba koy bayran?",
+    "body": "Libre sa mga klinika sa siyudad. Ang pribadong klinika pwede maningil og hangtod ₱900 sa tibuok tuig. Libre ang mga tambal sa listahan hangtod maabot ang ₱20,000, ug mobalik kini kada Enero 1."
+  },
+  "places": {
+    "clinics": "Ika-1 ug ika-2: Mga klinika sa Iligan",
+    "pharmacies": "Ika-3: Mga botika sa Iligan",
+    "callFirst": "Tawag una sa dili pa moadto. Pangutan-a kung naa silay stock sa imong tambal o bakanteng iskedyul.",
+    "clinicsDate": "Hangtod Disyembre 31, 2026 kini nga mga klinika sa listahan sa PhilHealth. Wala pa namo makita ang listahan para sa 2027.",
+    "public": "Klinika sa siyudad, libre",
+    "private": "Pribado",
+    "noPhone": "Walay magamit nga numero sa listahan sa PhilHealth",
+    "map": "Mapa"
+  },
+  "all": {
+    "title": "Tan-awa ang tanang {{count}} ka tambal"
+  },
+  "groups": {
+    "anti-infectives": "Impeksyon",
+    "anti-thrombotics": "Pagbara sa dugo",
+    "cardiology": "High blood, kasingkasing ug uban pa",
+    "dermatologic": "Panit",
+    "endocrine": "Diabetes, kolesterol ug thyroid",
+    "family-planning": "Pagplano sa pamilya",
+    "anti-tb": "Tuberculosis (TB)",
+    "gastrointestinal": "Tiyan",
+    "mental-health": "Panglawas sa pangisip",
+    "musculoskeletal": "Bukog, lutahan ug kaunoran",
+    "nervous-system": "Ugat (nerves)",
+    "pain-relievers": "Sakit ug hilanat",
+    "respiratory": "Ubo, sip-on, allergy ug hubak",
+    "smoking-cessation": "Paghunong sa panigarilyo",
+    "supportive": "Bitamina ug uban pa",
+    "vaccine": "Bakuna"
+  },
+  "help": {
+    "title": "Gibalibaran o naglisod?",
+    "body": "Tawagi ang PhilHealth bisan unsang orasa:"
+  },
+  "disclaimer": "Hinimo sa mga boluntaryo, dili sa PhilHealth. Ang mga lugar gikan sa listahan sa PhilHealth niadtong {{listDate}}, gisusi niadtong {{checkedOn}}. Dili kini nga panid ang moingon kung unsang tambal ang imnon. Sunda ang imong doktor."
+}

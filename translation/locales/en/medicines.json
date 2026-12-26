@@ -1,0 +1,83 @@
+{
+  "title": "Is your medicine free?",
+  "description": "PhilHealth covers up to ₱20,000 of medicine a year for each member and qualified dependent. Type the name to check.",
+  "switchLanguage": "Basaha sa Bisaya",
+  "search": {
+    "label": "Name of your medicine",
+    "placeholder": "Example: Losartan",
+    "clear": "Clear",
+    "try": "Try:"
+  },
+  "notice": {
+    "startsSoon": "This list of {{count}} medicines starts on January 1, 2027. Until then, a shorter list applies."
+  },
+  "result": {
+    "onList": "On the free list",
+    "brand": "Sold as: {{brands}}. Check that the generic name on your box matches, because one brand can have different products.",
+    "strength": "Not every strength or form is covered. Ask the clinic about yours.",
+    "claim2days": "Claim it within 2 days of the prescription.",
+    "claim2weeks": "Claim it within 2 weeks of the prescription.",
+    "vaccine": "PhilHealth has not announced yet when free vaccines start.",
+    "tb": "Claim it within 2 days of the prescription. This does not use up your ₱20,000.",
+    "several": "{{count}} medicines match. Check which one is on your prescription.",
+    "none": "We can't find “{{query}}” on the list.",
+    "noneHelp": "Check the spelling, or look for the generic name on the box. You can also ask the clinic doctor if a listed medicine would suit you.",
+    "didYouMean": "Did you mean:",
+    "insulin": "Not every pharmacy is allowed to give insulin. Call first."
+  },
+  "steps": {
+    "title": "How to get it free",
+    "one": {
+      "title": "Register at a YAKAP clinic",
+      "body": "Bring your PhilHealth number and a valid ID. You can also register in the eGovPH app."
+    },
+    "two": {
+      "title": "See the doctor there",
+      "body": "Ask for a GAMOT prescription. It has a special code. An ordinary prescription will not work."
+    },
+    "three": {
+      "title": "Take it to a listed pharmacy",
+      "body": "Bring the prescription and a government ID. If you can't go yourself, someone who lives with you can claim it. Bring IDs for both of you, and ask the pharmacy if they need a letter."
+    }
+  },
+  "cost": {
+    "title": "Will I pay anything?",
+    "body": "City clinics are free. A private clinic may charge up to ₱900 for the whole year. Listed medicines are free until you reach ₱20,000, which resets every January 1."
+  },
+  "places": {
+    "clinics": "Step 1 and 2: Clinics in Iligan",
+    "pharmacies": "Step 3: Pharmacies in Iligan",
+    "callFirst": "Call before you go. Ask if they have your medicine or an open slot.",
+    "clinicsDate": "PhilHealth lists these clinics until December 31, 2026. We have not seen the 2027 list yet.",
+    "public": "City clinic, free",
+    "private": "Private",
+    "noPhone": "No working number on PhilHealth's list",
+    "map": "Map"
+  },
+  "all": {
+    "title": "See all {{count}} medicines"
+  },
+  "groups": {
+    "anti-infectives": "Infections",
+    "anti-thrombotics": "Blood clots",
+    "cardiology": "Blood pressure, heart and others",
+    "dermatologic": "Skin",
+    "endocrine": "Diabetes, cholesterol and thyroid",
+    "family-planning": "Family planning",
+    "anti-tb": "Tuberculosis (TB)",
+    "gastrointestinal": "Stomach",
+    "mental-health": "Mental health",
+    "musculoskeletal": "Bones, joints and muscles",
+    "nervous-system": "Nerves",
+    "pain-relievers": "Pain and fever",
+    "respiratory": "Cough, colds, allergy and asthma",
+    "smoking-cessation": "Quitting smoking",
+    "supportive": "Vitamins and others",
+    "vaccine": "Vaccines"
+  },
+  "help": {
+    "title": "Refused or having trouble?",
+    "body": "Call PhilHealth any time, day or night:"
+  },
+  "disclaimer": "Made by volunteers, not by PhilHealth. Places are from PhilHealth's list of {{listDate}}, checked on {{checkedOn}}. This page does not tell you what medicine to take. Follow your doctor."
+}

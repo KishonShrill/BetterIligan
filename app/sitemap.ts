@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "/", freq: "weekly", prio: 1 },
     { path: "/services", freq: "daily", prio: 0.9 },
+    { path: "/services/free-medicines", freq: "monthly", prio: 0.9 },
     { path: "/disaster", freq: "weekly", prio: 0.9 },
     { path: "/bangon-iligan", freq: "daily", prio: 0.9 },
     { path: "/iligan/city-stats", freq: "weekly", prio: 0.8 },
