@@ -1,0 +1,88 @@
+{
+  "title": "Libre ba ang imong tambal?",
+  "description": "Hangtod ₱20,000 nga tambal kada tuig ang sagot sa PhilHealth. I-type ang ngalan.",
+  "switchLanguage": "Read in English",
+  "search": {
+    "label": "Ngalan sa imong tambal",
+    "placeholder": "Pananglitan: Losartan",
+    "clear": "Papasa",
+    "try": "Sulayi:"
+  },
+  "notice": {
+    "startsSoon": "Magsugod ang bag-ong listahan sa Enero 1, 2027."
+  },
+  "result": {
+    "onList": "Oo, naa sa libre nga listahan",
+    "brand": "Siguroha nga mao ni ang ngalan sa imong kahon.",
+    "strength": "Pangutan-a ang klinika kung sagot ba ang imong gramahe.",
+    "vaccine": "Wala pay petsa ang libreng bakuna.",
+    "tb": "Dili kini makunhod sa imong ₱20,000.",
+    "none": "Wala namo makit-i ang “{{query}}”.",
+    "noneHelp": "Sulayi ang generic name sa kahon, o pangutan-a ang doktor sa klinika.",
+    "didYouMean": "Kini ba ang imong pasabot:",
+    "insulin": "Dili tanang botika naay insulin. Tawag una.",
+    "claimBy": "Kuhaa hangtod",
+    "ifToday": "kung karong adlawa ka giresetahan",
+    "pick": "Asa ani ang naa sa imong reseta?"
+  },
+  "steps": {
+    "title": "Unsaon pagkuha nga libre",
+    "one": {
+      "title": "Magparehistro sa YAKAP clinic",
+      "body": "Dad-a ang PhilHealth number ug ID."
+    },
+    "two": {
+      "title": "Magpakonsulta sa doktor didto",
+      "body": "Pangayo og GAMOT nga reseta. Dili pwede ang ordinaryo."
+    },
+    "three": {
+      "title": "Kuhaa ang tambal",
+      "body": "Dad-a ang reseta ug government ID sa botika nga naa sa listahan."
+    }
+  },
+  "cost": {
+    "title": "Pila akong bayran?",
+    "city": "Klinika sa siyudad",
+    "cityPays": "Libre",
+    "private": "Pribadong klinika",
+    "privatePays": "Hangtod ₱900 kada tuig",
+    "medicine": "Tambal sa listahan",
+    "medicinePays": "Libre hangtod ₱20,000 kada tuig"
+  },
+  "places": {
+    "callFirst": "Tawag una kung naa silay stock. Pwede ang kauban nimo sa balay ang mokuha: dad-a ang duha ka ID, ug pangutana kung kinahanglan og sulat.",
+    "clinicsDate": "Hangtod Disyembre 31, 2026 kini nga listahan. Tawag una.",
+    "public": "Klinika sa siyudad, libre",
+    "private": "Pribado",
+    "noPhone": "Walay numero sa listahan",
+    "map": "Mapa",
+    "one": "Tan-awa ang {{count}} ka klinika",
+    "three": "Tan-awa ang {{count}} ka botika"
+  },
+  "all": {
+    "title": "Tan-awa ang tanang {{count}} ka tambal"
+  },
+  "groups": {
+    "anti-infectives": "Impeksyon",
+    "anti-thrombotics": "Pagbara sa dugo",
+    "cardiology": "High blood, kasingkasing ug uban pa",
+    "dermatologic": "Panit",
+    "endocrine": "Diabetes, kolesterol ug thyroid",
+    "family-planning": "Pagplano sa pamilya",
+    "anti-tb": "Tuberculosis (TB)",
+    "gastrointestinal": "Tiyan",
+    "mental-health": "Panglawas sa pangisip",
+    "musculoskeletal": "Bukog, lutahan ug kaunoran",
+    "nervous-system": "Ugat (nerves)",
+    "pain-relievers": "Sakit ug hilanat",
+    "respiratory": "Ubo, sip-on, allergy ug hubak",
+    "smoking-cessation": "Paghunong sa panigarilyo",
+    "supportive": "Bitamina ug uban pa",
+    "vaccine": "Bakuna"
+  },
+  "help": {
+    "title": "Gibalibaran o naglisod?",
+    "body": "Tawagi ang PhilHealth, adlaw o gabii:"
+  },
+  "disclaimer": "Hinimo sa mga boluntaryo, dili sa PhilHealth. Gikan sa listahan sa PhilHealth niadtong {{listDate}}, gisusi {{checkedOn}}. Sunda kanunay ang imong doktor."
+}

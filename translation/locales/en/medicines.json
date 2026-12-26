@@ -1,0 +1,88 @@
+{
+  "title": "Is your medicine free?",
+  "description": "PhilHealth covers up to ₱20,000 of medicine a year. Type the name to check.",
+  "switchLanguage": "Basaha sa Bisaya",
+  "search": {
+    "label": "Name of your medicine",
+    "placeholder": "Example: Losartan",
+    "clear": "Clear",
+    "try": "Try:"
+  },
+  "notice": {
+    "startsSoon": "The new list starts January 1, 2027."
+  },
+  "result": {
+    "onList": "Yes, it's on the free list",
+    "brand": "Check that your box says this name.",
+    "strength": "Ask the clinic if your strength is covered.",
+    "vaccine": "No start date yet for free vaccines.",
+    "tb": "This does not use up your ₱20,000.",
+    "none": "We can't find “{{query}}”.",
+    "noneHelp": "Try the generic name on the box, or ask the clinic doctor.",
+    "didYouMean": "Did you mean:",
+    "insulin": "Not all pharmacies give insulin. Call first.",
+    "claimBy": "Claim it by",
+    "ifToday": "if you got the prescription today",
+    "pick": "Which one is on your prescription?"
+  },
+  "steps": {
+    "title": "How to get it free",
+    "one": {
+      "title": "Register at a YAKAP clinic",
+      "body": "Bring your PhilHealth number and an ID."
+    },
+    "two": {
+      "title": "See the doctor there",
+      "body": "Ask for a GAMOT prescription. An ordinary one won't work."
+    },
+    "three": {
+      "title": "Get your medicine",
+      "body": "Bring the prescription and a government ID to a listed pharmacy."
+    }
+  },
+  "cost": {
+    "title": "What will I pay?",
+    "city": "City clinic",
+    "cityPays": "Free",
+    "private": "Private clinic",
+    "privatePays": "Up to ₱900 a year",
+    "medicine": "Medicine on the list",
+    "medicinePays": "Free up to ₱20,000 a year"
+  },
+  "places": {
+    "callFirst": "Call first to ask if they have it. Someone who lives with you can go for you: bring both IDs, and ask if a letter is needed.",
+    "clinicsDate": "This list is good until December 31, 2026. Call first.",
+    "public": "City clinic, free",
+    "private": "Private",
+    "noPhone": "No phone number listed",
+    "map": "Map",
+    "one": "See {{count}} clinics",
+    "three": "See {{count}} pharmacies"
+  },
+  "all": {
+    "title": "See all {{count}} medicines"
+  },
+  "groups": {
+    "anti-infectives": "Infections",
+    "anti-thrombotics": "Blood clots",
+    "cardiology": "Blood pressure, heart and others",
+    "dermatologic": "Skin",
+    "endocrine": "Diabetes, cholesterol and thyroid",
+    "family-planning": "Family planning",
+    "anti-tb": "Tuberculosis (TB)",
+    "gastrointestinal": "Stomach",
+    "mental-health": "Mental health",
+    "musculoskeletal": "Bones, joints and muscles",
+    "nervous-system": "Nerves",
+    "pain-relievers": "Pain and fever",
+    "respiratory": "Cough, colds, allergy and asthma",
+    "smoking-cessation": "Quitting smoking",
+    "supportive": "Vitamins and others",
+    "vaccine": "Vaccines"
+  },
+  "help": {
+    "title": "Refused or having trouble?",
+    "body": "Call PhilHealth, day or night:"
+  },
+  "disclaimer": "Made by volunteers, not PhilHealth. From PhilHealth's list of {{listDate}}, checked {{checkedOn}}. Always follow your doctor."
+}

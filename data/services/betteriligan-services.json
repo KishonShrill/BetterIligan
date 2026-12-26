@@ -1,5 +1,17 @@
 [
   {
+    "slug": "free-medicines",
+    "title": "Free Medicine Checker",
+    "category": "Health and Wellness",
+    "description": "Check if your medicine is on PhilHealth's free list, and find the clinics and pharmacies in Iligan where you can get it.",
+    "tags": ["tambal", "gamot", "libre", "PhilHealth", "YAKAP", "botika"],
+    "source": "community",
+    "isWalkIn": false,
+    "isOnline": true,
+    "type": "custom_link",
+    "href": "/services/free-medicines"
+  },
+  {
     "slug": "applicance-electricity-calculator",
     "title": "Appliance Electricity Calculator",
     "category": "Electricity",

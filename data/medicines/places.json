@@ -1,0 +1,133 @@
+{
+  "source": {
+    "listDate": "2026-11-30",
+    "checkedOn": "2026-12-26",
+    "clinicsListedUntil": "2026-12-31",
+    "clinicsUrl": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf",
+    "pharmaciesUrl": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/GAMOT.pdf"
+  },
+  "clinics": [
+    {
+      "name": "Iligan City YAKAP Clinic – City Hall",
+      "address": "Buhanginan Hills, Pala-o",
+      "phones": [],
+      "sector": "public"
+    },
+    {
+      "name": "Iligan City YAKAP Clinic – Dalipuga",
+      "address": "Purok 3, Dalipuga",
+      "phones": ["0935 524 9213"],
+      "sector": "public"
+    },
+    {
+      "name": "Iligan City YAKAP Clinic – Luinab",
+      "address": "Bahayan, Luinab",
+      "phones": ["0927 606 8180"],
+      "sector": "public"
+    },
+    {
+      "name": "Iligan City YAKAP Clinic – Maria Cristina",
+      "address": "Barangay Maria Cristina",
+      "phones": ["0975 341 4644"],
+      "sector": "public"
+    },
+    {
+      "name": "Iligan City YAKAP Clinic – Tibanga",
+      "address": "Purok 8, Tibanga",
+      "phones": ["0945 168 6792"],
+      "sector": "public"
+    },
+    {
+      "name": "Adventist Medical Center – Iligan City",
+      "address": "Andres Bonifacio Avenue, San Miguel",
+      "phones": [],
+      "sector": "private"
+    },
+    {
+      "name": "Dr. Uy Hospital",
+      "address": "0088 Roxas Avenue, Poblacion",
+      "phones": [],
+      "sector": "private"
+    },
+    {
+      "name": "EPH Multi-Specialty and Diagnostic Center",
+      "address": "G/F Yap Building, Purok 13, Santiago",
+      "phones": ["0917 830 4902"],
+      "sector": "private"
+    },
+    {
+      "name": "Grospe Polymedic – YAKAP Clinic",
+      "address": "3rd East Rosario Heights, Tubod",
+      "phones": ["0917 322 5441", "0909 718 3137"],
+      "sector": "private"
+    },
+    {
+      "name": "Mercy Community Hospital",
+      "address": "Sisters of Mercy Road, Camague, Tubod",
+      "phones": ["0917 710 5491"],
+      "sector": "private"
+    }
+  ],
+  "pharmacies": [
+    {
+      "name": "Adventist Medical Center – Iligan City",
+      "address": "Andres Bonifacio Avenue, San Miguel",
+      "phones": ["0956 482 0175"]
+    },
+    {
+      "name": "Alrahima Pharmacy",
+      "address": "Stall 13, A&B Nehal-Padian, Bacolod Street, Port Area, Poblacion",
+      "phones": ["0919 689 9304"]
+    },
+    {
+      "name": "Botica Ycsobel",
+      "address": "G/F Victor Jaraba Building, Quezon Avenue Extension, Pala-o",
+      "phones": ["0917 322 6116"]
+    },
+    {
+      "name": "D-Shan Pharma & Trade Center",
+      "address": "ERA Building, San Miguel Street, Poblacion",
+      "phones": ["0917 152 4697", "063 223 7053"]
+    },
+    {
+      "name": "Dr. Uy Hospital",
+      "address": "0088 Roxas Avenue, Poblacion",
+      "phones": ["0916 765 4418"]
+    },
+    {
+      "name": "Eagles Pharmahealth – Fuentes",
+      "address": "Fuentes, Maria Cristina",
+      "phones": ["0905 366 6685"]
+    },
+    {
+      "name": "Eagles Pharmahealth – Santiago",
+      "address": "G/F Yap Building, Tibanga Highway, Purok 13, Santiago",
+      "phones": ["0905 366 6685"]
+    },
+    {
+      "name": "FK Pharmacy",
+      "address": "0155 Aguinaldo Extension, Pala-o",
+      "phones": ["0920 926 8723", "0955 857 1993"]
+    },
+    {
+      "name": "Fourmula 1 + Botika ng Bayan",
+      "address": "Aguinaldo Street, Pala-o",
+      "phones": ["0955 266 2108"]
+    },
+    {
+      "name": "Iligan Diagnostic Center Cooperative (Cooplab)",
+      "address": "Quezon Avenue Extension, Pala-o",
+      "phones": ["0955 913 2466"]
+    },
+    {
+      "name": "Rapha Drugstore",
+      "address": "G/F Ong Building, Andres Bonifacio Avenue, Tibanga",
+      "phones": ["0951 028 5172", "0965 571 2377"]
+    },
+    {
+      "name": "RM Health Meds Pharmacy",
+      "address": "Pala-o",
+      "phones": ["0917 310 8924", "0917 115 2870"]
+    }
+  ]
+}
