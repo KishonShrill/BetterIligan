@@ -275,6 +275,7 @@ test("peso amounts: full to the centavo, short in millions, headline split into 
   assert.equal(formatPesoShort(49000000), "₱49.0M");
   assert.equal(formatPesoShort(1978999.7), "₱2.0M");
   assert.equal(formatPesoShort(950000), "₱950K");
+  assert.equal(formatPesoShort(999600), "₱1.0M");
   assert.deepEqual(splitAmount(671378284.24), {
     value: "₱671.4",
     unit: "million",

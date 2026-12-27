@@ -162,7 +162,8 @@ export function formatPeso(amount: number): string {
 }
 
 export function formatPesoShort(amount: number): string {
-  if (amount >= 1_000_000) return `₱${(amount / 1_000_000).toFixed(1)}M`;
+  // 999,500 and up would round to "1000K", so it reads as millions.
+  if (amount >= 999_500) return `₱${(amount / 1_000_000).toFixed(1)}M`;
   return `₱${Math.round(amount / 1000)}K`;
 }
 
