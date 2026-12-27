@@ -5,17 +5,13 @@
     "officialUrl": "https://transparency.dpwh.gov.ph/",
     "retrievedVia": [
       {
-        "name": "BetterGov.ph flood-control project list (export of the DPWH data, 2025-11-08)",
+        "name": "BetterGov.ph flood-control project list (its search index of the DPWH data, queried directly)",
         "url": "https://bettergov.ph/flood-control-projects"
-      },
-      {
-        "name": "Hugging Face mirror of that export (CC BY-SA 4.0)",
-        "url": "https://huggingface.co/datasets/chrisandrei/DPWH_Flood_Control_2018-2025_Projects"
       }
     ],
     "filter": "Municipality = ILIGAN CITY (LANAO DEL NORTE)",
     "pulled": "2026-12-27",
-    "note": "Rows are copied as published, including the contractor names. Only the fields shown on the page are kept. No row has been added, edited or invented."
+    "note": "Pulled from BetterGov.ph's own index (filter Municipality = ILIGAN CITY (LANAO DEL NORTE), 20 rows) and checked field by field against the earlier copy: all values identical. Rows are copied as published, including the contractor names. Only the fields shown on the page are kept. No row has been added, edited or invented."
   },
   "entries": [
     {
