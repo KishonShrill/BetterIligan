@@ -24,12 +24,12 @@ export default function HowIliganWorksClient({
       leadKey="index-lead"
       asideFirstOnPhone
       aside={
-        <Panel aria-label={t("index-title")}>
+        <Panel as="div">
           <ol className="relative space-y-5">
             {/* Connector between the numbered steps, inside the card. */}
             <span
               aria-hidden="true"
-              className="absolute top-4 bottom-4 left-[15px] w-0.5 bg-slate-300"
+              className="absolute top-4 bottom-4 left-[15px] w-0.5 bg-slate-500"
             />
             {LOOP.map((key, i) => (
               <li key={key} className="relative flex items-center gap-3">

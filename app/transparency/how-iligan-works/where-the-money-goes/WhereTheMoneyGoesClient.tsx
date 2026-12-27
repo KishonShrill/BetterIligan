@@ -127,10 +127,12 @@ export default function WhereTheMoneyGoesClient({
         <ol className="relative mt-4 space-y-5">
           <span
             aria-hidden="true"
-            className="absolute top-2 bottom-2 left-[5px] w-0.5 bg-slate-200"
+            className="absolute top-2 bottom-2 left-[5px] w-0.5 bg-slate-500"
           />
           {CALENDAR.map((key) => {
-            const [date, step] = t(key).split(" — ");
+            // Strings read "Jul 15 — Step"; without the dash, show it whole.
+            const [date, ...rest] = t(key).split(" — ");
+            const step = rest.join(" — ");
             return (
               <li key={key} className="relative flex gap-4">
                 <span

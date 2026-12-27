@@ -88,10 +88,10 @@ export default function WhoRunsIliganClient({
             aria-hidden="true"
             className="relative hidden h-8 w-full md:block"
           >
-            <span className="absolute top-0 left-1/2 h-4 w-px bg-slate-400" />
-            <span className="absolute top-4 right-1/4 left-1/4 h-px bg-slate-400" />
-            <span className="absolute top-4 left-1/4 h-4 w-px bg-slate-400" />
-            <span className="absolute top-4 right-1/4 h-4 w-px bg-slate-400" />
+            <span className="absolute top-0 left-1/2 h-4 w-px bg-slate-500" />
+            <span className="absolute top-4 right-1/4 left-1/4 h-px bg-slate-500" />
+            <span className="absolute top-4 left-1/4 h-4 w-px bg-slate-500" />
+            <span className="absolute top-4 right-1/4 h-4 w-px bg-slate-500" />
           </div>
         </div>
         <div className="grid gap-4 md:grid-cols-2 md:items-start">

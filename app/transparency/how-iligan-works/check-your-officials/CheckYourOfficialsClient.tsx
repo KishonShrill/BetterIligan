@@ -24,17 +24,9 @@ export default function CheckYourOfficialsClient({
       leadKey="l3-lead"
       aside={
         <Panel aria-labelledby="l3-you-vote">
-          <div className="flex items-center gap-3">
-            <span
-              aria-hidden="true"
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white"
-            >
-              1
-            </span>
-            <h2 id="l3-you-vote" className="text-lg font-bold text-slate-900">
-              {t("l3-you-vote")}
-            </h2>
-          </div>
+          <h2 id="l3-you-vote" className="text-lg font-bold text-slate-900">
+            {t("l3-you-vote")}
+          </h2>
           <p className="mt-3 text-slate-600">{t("l3-next-vote")}</p>
           <div className="mt-3">
             <LinkRow
