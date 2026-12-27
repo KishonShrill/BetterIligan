@@ -81,8 +81,13 @@ function clusterIcon(color: string | null, count: number, label: string) {
 // Leaflet markers are focusable (tabindex 0, role button) but only act on
 // Enter when a popup is bound, so Enter and Space are handled here.
 function isActivationKey(e: L.LeafletEvent): boolean {
-  const key = (e as L.LeafletKeyboardEvent).originalEvent?.key;
-  return key === "Enter" || key === " ";
+  const original = (e as L.LeafletKeyboardEvent).originalEvent;
+  if (original?.key === " ") {
+    // Space would also scroll the page.
+    original.preventDefault();
+    return true;
+  }
+  return original?.key === "Enter";
 }
 
 function useZoom() {
