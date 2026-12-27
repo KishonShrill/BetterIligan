@@ -169,11 +169,15 @@ export default function ProjectsClient({
         ? String(summary.firstYear ?? "")
         : t("yearRange", { from: summary.firstYear, to: summary.lastYear });
 
+  // Source names stay as published; only the labels around them translate.
   const references = [
-    { title: `DPWH Transparency Portal (official)`, url: source.officialUrl },
+    { title: t("refOfficial"), url: source.officialUrl },
     ...source.retrievedVia.map((r) => ({ title: r.name, url: r.url })),
     {
-      title: `Barangay centres: ${centresSource.name} (${centresSource.license}), pulled ${centresSource.pulled}`,
+      title: t("refCentres", {
+        license: centresSource.license,
+        date: centresSource.pulled,
+      }),
       url: centresSource.url,
     },
   ];
@@ -384,7 +388,7 @@ export default function ProjectsClient({
 
         <ReferencesFooter
           references={references}
-          disclaimer={`${t("referencesDisclaimer")} Pulled ${source.pulled}.`}
+          disclaimer={`${t("referencesDisclaimer")} ${t("pulledOn", { date: source.pulled })}`}
         />
       </div>
     </main>

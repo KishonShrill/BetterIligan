@@ -1,6 +1,5 @@
 {
   "title": "Projects in Iligan",
-  "metaDescription": "Map of public infrastructure projects in Iligan City from official DPWH records: where each project is, what it cost, who built it and the official record.",
   "headline": "<amount>{{amount}}</amount> in {{count}} projects, {{year}}",
   "headlineOne": "<amount>{{amount}}</amount> in {{count}} project, {{year}}",
   "yearRange": "{{from}} to {{to}}",
@@ -51,12 +50,14 @@
   "empty": "No projects match these filters.",
   "loadingMap": "Loading map…",
   "close": "Close project details",
-  "backToList": "All projects",
   "zoomIn": "Zoom in",
   "zoomOut": "Zoom out",
   "mapLabel": "Map of projects in Iligan City",
   "clusterLabel": "{{count}} projects here. Zoom in to see them.",
   "dotLabel": "{{name}}, {{type}}",
   "referencesDisclaimer": "Figures and contractor names are copied from the DPWH records as published. This page does not judge any project; open the official record for the full details.",
-  "brgyShort": "Brgy. {{barangay}}"
+  "brgyShort": "Brgy. {{barangay}}",
+  "refOfficial": "DPWH Transparency Portal (official)",
+  "refCentres": "Barangay centres: OpenStreetMap place nodes ({{license}}), pulled {{date}}",
+  "pulledOn": "Pulled {{date}}."
 }
