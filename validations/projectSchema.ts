@@ -37,6 +37,11 @@ export const DpwhProjectsFileSchema = z.object({
   entries: z.array(DpwhProjectRowSchema).min(1),
 });
 
+// Only the names are read from data/iligan/barangay.json.
+export const BarangayNamesSchema = z
+  .array(z.object({ name: z.string().min(1) }))
+  .min(1);
+
 export const BarangayCentresFileSchema = z.object({
   source: z.object({
     name: z.string(),

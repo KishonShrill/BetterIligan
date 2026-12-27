@@ -3,6 +3,7 @@
 // zod into the browser build). The page passes the parsed values as props.
 import {
   BarangayCentresFileSchema,
+  BarangayNamesSchema,
   DpwhProjectsFileSchema,
 } from "@/validations/projectSchema";
 import {
@@ -18,7 +19,7 @@ import rawCentres from "./barangay-centres.json";
 const dpwh = DpwhProjectsFileSchema.parse(rawDpwh);
 const centresFile = BarangayCentresFileSchema.parse(rawCentres);
 
-export const barangayNames: string[] = (rawBarangays as { name: string }[])
+export const barangayNames: string[] = BarangayNamesSchema.parse(rawBarangays)
   .map((b) => b.name)
   .sort((a, b) => a.localeCompare(b));
 
