@@ -92,6 +92,11 @@
         "href": "/transparency"
       },
       {
+        "name": "How Iligan Works",
+        "description": "Who runs the city, where the money goes, and how to check. Three short lessons from the law.",
+        "href": "/transparency/how-iligan-works"
+      },
+      {
         "name": "Budget & Finances",
         "description": "See where the city's revenue comes from and where it's spent.",
         "href": "/transparency/budget"

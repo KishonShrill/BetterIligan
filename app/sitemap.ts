@@ -19,6 +19,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/travel/transportation/jeepney", freq: "monthly", prio: 0.8 },
     { path: "/travel/transportation/kalesa", freq: "monthly", prio: 0.8 },
     { path: "/travel/waterfalls", freq: "monthly", prio: 0.8 },
+    { path: "/transparency/how-iligan-works", freq: "yearly", prio: 0.8 },
+    {
+      path: "/transparency/how-iligan-works/who-runs-iligan",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/where-the-money-goes",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/check-your-officials",
+      freq: "yearly",
+      prio: 0.7,
+    },
     { path: "/transparency/budget", freq: "monthly", prio: 0.8 },
     { path: "/transparency/resolutions", freq: "monthly", prio: 0.8 },
     { path: "/transparency/executive-orders", freq: "monthly", prio: 0.8 },

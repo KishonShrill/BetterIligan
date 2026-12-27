@@ -74,6 +74,7 @@ const sections: SitemapSection[] = [
     title: "Transparency",
     links: [
       { label: "Transparency Overview", href: "/transparency" },
+      { label: "How Iligan Works", href: "/transparency/how-iligan-works" },
       { label: "Budget & Finances", href: "/transparency/budget" },
       { label: "Executive Orders", href: "/transparency/executive-orders" },
       { label: "Bids & Procurement", href: "/transparency/bids" },
