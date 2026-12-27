@@ -77,6 +77,7 @@ const sections: SitemapSection[] = [
       { label: "Budget & Finances", href: "/transparency/budget" },
       { label: "Executive Orders", href: "/transparency/executive-orders" },
       { label: "Bids & Procurement", href: "/transparency/bids" },
+      { label: "Projects in Iligan", href: "/transparency/projects" },
       {
         label: "Budgets to Projects Transparency",
         href: "https://budget.betteriligancity.org/",
