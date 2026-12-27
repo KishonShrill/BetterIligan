@@ -112,6 +112,11 @@
         "href": "/transparency/bids"
       },
       {
+        "name": "Projects in Iligan",
+        "description": "Map of public works projects in the city from official DPWH records.",
+        "href": "/transparency/projects"
+      },
+      {
         "name": "Budget to Projects Transparency",
         "description": "112 projects for Iligan City in the 2027 budget.",
         "href": "https://budget.betteriligancity.org/"

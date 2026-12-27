@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/transparency/resolutions", freq: "monthly", prio: 0.8 },
     { path: "/transparency/executive-orders", freq: "monthly", prio: 0.8 },
     { path: "/transparency/bids", freq: "monthly", prio: 0.8 },
+    { path: "/transparency/projects", freq: "monthly", prio: 0.8 },
     { path: "/open-data", freq: "yearly", prio: 0.7 },
     { path: "/about", freq: "yearly", prio: 0.7 },
     { path: "/about/how-to-contribute", freq: "weekly", prio: 0.9 },
