@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "How Iligan Works",
   description:
-    "Who runs Iligan City, where the city's money comes from and goes, and how to check. Three short lessons, each from the law.",
+    "Who runs Iligan City, where its money goes, how a city law is made, your barangay, how you vote, where Iligan fits, and your rights at city hall. Eight short lessons, each from the law.",
 };
 
 export default function HowIliganWorksPage() {

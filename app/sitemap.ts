@@ -35,6 +35,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
       freq: "yearly",
       prio: 0.7,
     },
+    {
+      path: "/transparency/how-iligan-works/how-a-city-law-is-made",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/your-barangay",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/how-you-vote",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/where-iligan-fits",
+      freq: "yearly",
+      prio: 0.7,
+    },
+    {
+      path: "/transparency/how-iligan-works/your-rights-at-city-hall",
+      freq: "yearly",
+      prio: 0.7,
+    },
     { path: "/transparency/budget", freq: "monthly", prio: 0.8 },
     { path: "/transparency/resolutions", freq: "monthly", prio: 0.8 },
     { path: "/transparency/executive-orders", freq: "monthly", prio: 0.8 },
