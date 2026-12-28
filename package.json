@@ -11,6 +11,7 @@
     "start": "npm run db:migrate:start && wrangler dev --config dist/server/wrangler.json",
     "prepare": "husky",
     "lint": "eslint",
+    "test": "tsx --test 'lib/**/*.test.ts' 'data/**/*.test.ts'",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "generate-og": "tsx scripts/generate-og-images.tsx",
     "format": "prettier --write .",

@@ -30,7 +30,7 @@ Notes:
 
 - `npm run lint` is **non-blocking** in CI (`continue-on-error: true`) due to existing debt on main; the build and commitlint checks must still pass.
 - The **pre-push hook** runs `npm run generate-og && npm run build`; the **pre-commit hook** runs prettier.
-- **There is no test runner or test script** in this project. CI consists of lint + build + commitlint only.
+- **Tests:** `npm test` runs the `node:test` files under `lib/` and `data/` through `tsx` (pure helpers and static-data checks). CI does not run them yet; CI consists of lint + build + commitlint.
 
 ## Architecture
 
