@@ -15,6 +15,8 @@ import transparencyEn from "./locales/en/transparency.json";
 import transparencyCeb from "./locales/ceb/transparency.json";
 import governmentEn from "./locales/en/government.json";
 import governmentCeb from "./locales/ceb/government.json";
+import civicsEn from "./locales/en/civics.json";
+import civicsCeb from "./locales/ceb/civics.json";
 
 const resources = {
   en: {
@@ -25,6 +27,7 @@ const resources = {
     services: servicesEn,
     transparency: transparencyEn,
     government: governmentEn,
+    civics: civicsEn,
   },
   ceb: {
     home: homeCeb,
@@ -34,6 +37,7 @@ const resources = {
     services: servicesCeb,
     transparency: transparencyCeb,
     government: governmentCeb,
+    civics: civicsCeb,
   },
 };
 
@@ -52,6 +56,7 @@ if (!i18n.isInitialized) {
       "services",
       "transparency",
       "government",
+      "civics",
     ],
     defaultNS: "home",
     interpolation: {
