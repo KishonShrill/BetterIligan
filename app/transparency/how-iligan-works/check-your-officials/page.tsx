@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import CheckYourOfficialsClient from "./CheckYourOfficialsClient";
-import { checkPlaces } from "@/data/civics/how-iligan-works";
+import { checkPlaces, nextTeaser } from "@/data/civics/how-iligan-works";
 
 export const dynamic = "force-static";
 
@@ -11,5 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function CheckYourOfficialsPage() {
-  return <CheckYourOfficialsClient places={checkPlaces} />;
+  return (
+    <CheckYourOfficialsClient places={checkPlaces} next={nextTeaser(3)!} />
+  );
 }

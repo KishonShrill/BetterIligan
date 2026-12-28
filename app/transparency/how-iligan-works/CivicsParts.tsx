@@ -7,7 +7,7 @@ import "@/translation/i18n";
 import SubpageNav from "@/components/ui/SubpageNav";
 import SubpageHero from "@/components/ui/SubpageHero";
 import { cn } from "@/lib/utils";
-import { hostOf, isExternal } from "@/lib/civics";
+import { HOW_ILIGAN_WORKS_PATH, hostOf, isExternal } from "@/lib/civics";
 import type { CivicsLink } from "@/validations/civicsSchema";
 
 export function useCivics() {
@@ -68,6 +68,139 @@ export function Dots({
         <span key={i} className="h-2.5 w-2.5 rounded-full bg-slate-500" />
       ))}
     </div>
+  );
+}
+
+/** A light grey block inside a card, as the levels of lesson 1. */
+export function Tint({
+  className,
+  children,
+  ...props
+}: React.HTMLAttributes<HTMLDivElement>) {
+  return (
+    <div className={cn("rounded-2xl bg-slate-100 p-4", className)} {...props}>
+      {children}
+    </div>
+  );
+}
+
+export type PathStep = { title: string; body: string };
+
+/**
+ * Numbered steps joined by a line: the path a law, a dispute or a vote
+ * takes. The numbers come from the list order (start sets the first one).
+ * The connector is decorative; the order is the list's own.
+ */
+export function PathSteps({
+  steps,
+  start = 1,
+  continues = false,
+  headingLevel = "h3",
+}: {
+  steps: PathStep[];
+  start?: number;
+  headingLevel?: "h2" | "h3";
+  /** Draw the line on past the last step (something follows it). */
+  continues?: boolean;
+}) {
+  const Heading = headingLevel;
+  return (
+    <ol className="space-y-0" start={start}>
+      {steps.map((step, i) => {
+        const last = i === steps.length - 1;
+        return (
+          <li key={step.title} className="flex gap-3">
+            <div
+              aria-hidden="true"
+              className="flex w-8 shrink-0 flex-col items-center"
+            >
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white">
+                {start + i}
+              </span>
+              {(!last || continues) && (
+                <span className="mt-1 w-0.5 flex-1 bg-slate-500" />
+              )}
+            </div>
+            <div className={cn("min-w-0 pt-1", (!last || continues) && "pb-5")}>
+              <Heading className="font-bold text-slate-900">
+                {step.title}
+              </Heading>
+              <p className="mt-0.5 text-sm text-slate-600">{step.body}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** A short list with small numbered tiles. */
+export function NumberedList({ items }: { items: string[] }) {
+  return (
+    <ol className="space-y-2.5">
+      {items.map((item, i) => (
+        <li key={item} className="flex items-start gap-3">
+          <span
+            aria-hidden="true"
+            className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-sm font-bold text-blue-700"
+          >
+            {i + 1}
+          </span>
+          <span className="pt-1 text-sm text-slate-900">{item}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** A row of small boxes, the first `filled` of them coloured. Decorative. */
+export function BoxRow({ total, filled }: { total: number; filled: number }) {
+  return (
+    <div aria-hidden="true" className="grid w-fit grid-cols-10 gap-1">
+      {Array.from({ length: total }, (_, i) => (
+        <span
+          key={i}
+          className={cn(
+            "h-4 w-4 rounded-[3px]",
+            i < filled ? "bg-emerald-700" : "bg-slate-200",
+          )}
+        />
+      ))}
+    </div>
+  );
+}
+
+/** The aside of a lesson: its sources, then the next lesson or the way back. */
+export function LessonAside({
+  sources,
+  next,
+}: {
+  sources: CivicsLink[];
+  next?: LessonTeaser;
+}) {
+  const t = useCivics();
+  return (
+    <>
+      <SourceList sources={sources} />
+      {next ? (
+        <LessonCard lesson={next} kicker={t("next-lesson")} />
+      ) : (
+        <Panel as="nav" aria-label={t("index-title")}>
+          <p className="font-semibold text-slate-900">
+            {t("back-to-index-card")}
+          </p>
+          <div className="mt-1">
+            <LinkRow
+              link={{
+                labelKey: "index-title",
+                href: HOW_ILIGAN_WORKS_PATH,
+                kind: "ours",
+              }}
+            />
+          </div>
+        </Panel>
+      )}
+    </>
   );
 }
 
