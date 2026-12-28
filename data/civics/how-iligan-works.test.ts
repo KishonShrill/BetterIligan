@@ -18,11 +18,21 @@ const root = process.cwd();
 const pageExists = (href: string) =>
   existsSync(path.join(root, "app", href, "page.tsx"));
 
-test("three lessons under Transparency, each with its own page", () => {
+test("eight lessons under Transparency, each with its own page", () => {
   assert.equal(HOW_ILIGAN_WORKS_PATH, "/transparency/how-iligan-works");
   assert.deepEqual(
     lessons.map((l) => l.number),
-    [1, 2, 3],
+    [1, 2, 3, 4, 5, 6, 7, 8],
+  );
+  assert.deepEqual(
+    lessons.slice(3).map((l) => l.slug),
+    [
+      "how-a-city-law-is-made",
+      "your-barangay",
+      "how-you-vote",
+      "where-iligan-fits",
+      "your-rights-at-city-hall",
+    ],
   );
   assert.ok(pageExists(HOW_ILIGAN_WORKS_PATH));
   for (const l of lessons) {
@@ -31,10 +41,52 @@ test("three lessons under Transparency, each with its own page", () => {
   }
 });
 
-test("next lesson runs 1 to 2 to 3, and 3 has none", () => {
-  assert.equal(nextLesson(1)?.number, 2);
-  assert.equal(nextLesson(2)?.number, 3);
-  assert.equal(nextLesson(3), undefined);
+test("next lesson runs 1 to 8 in order, and 8 has none", () => {
+  for (let n = 1; n < 8; n++) assert.equal(nextLesson(n)?.number, n + 1);
+  assert.equal(nextLesson(8), undefined);
+});
+
+test("lessons 4 to 8 each cite an official source and one of our pages", () => {
+  for (const l of lessons.filter((l) => l.number >= 4)) {
+    assert.ok(
+      l.sources.some((s) => s.kind === "official"),
+      "lesson " + l.number + " has no official source",
+    );
+    assert.ok(
+      l.sources.some((s) => s.kind === "ours"),
+      "lesson " + l.number + " has no BetterIligan page",
+    );
+  }
+});
+
+test("the numbers on lessons 4 to 8 match the law", () => {
+  // RA 7160 §54(b), §55(c), §59(a),(b); §122(a)
+  assert.match(en["l4-step-4-does"], /10 days/);
+  assert.match(en["l4-veto-does"], /two thirds/);
+  assert.match(en["l4-step-5-does"], /5 days/);
+  assert.match(en["l4-step-6-does"], /10 days after posting/);
+  assert.match(en["l4-you-does"], /1,000 registered voters/);
+  // RA 7160 §397, §404, §408, §410
+  assert.match(en["l5-assembly-who"], /15 or older/);
+  assert.match(en["l5-assembly-meets"], /twice a year/);
+  assert.match(en["l5-d3-does"], /Three lupon members/);
+  assert.match(en["l5-before-3"], /₱5,000/);
+  // RA 8189 §8, §9; RA 9369
+  assert.match(en["l6-step-1-does"], /18 or older/);
+  assert.match(en["l6-step-2-does"], /120 days/);
+  assert.match(en["l6-step-4-does"], /48 hours/);
+  // RA 11032 §9(b)(1); RA 6713 §5(a)
+  assert.match(en["l8-time-simple"], /3 working days/);
+  assert.match(en["l8-time-complex"], /7 working days/);
+  assert.match(en["l8-time-technical"], /20 working days/);
+  assert.match(en["l8-ask-3"], /15 working days/);
+  assert.match(en["lesson-of"], /of 8/);
+});
+
+test("strictly neutral wording, and kontra-baha for flood control", () => {
+  const all = [...Object.values(en), ...Object.values(ceb)].join(" ");
+  assert.doesNotMatch(all, /ghost project/i);
+  assert.match(ceb["l7-city-5"], /kontra-baha/);
 });
 
 test("every link is https or one of our existing pages", () => {
@@ -72,6 +124,17 @@ test("every See for yourself source from the design is kept", () => {
     "/transparency/budget",
     "/transparency/resolutions",
     "/transparency/executive-orders",
+    "https://lawphil.net/statutes/repacts/ra1996/ra_8189_1996.html",
+    "https://lawphil.net/statutes/repacts/ra2007/ra_9369_2007.html",
+    "https://lawphil.net/statutes/repacts/ra2009/ra_9724_2009.html",
+    "https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",
+    "https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html",
+    "https://lawphil.net/executive/execord/eo2016/eo_6_2016.html",
+    "https://lawphil.net/consti/cons1987.html",
+    "https://comelec.gov.ph/",
+    "https://arta.gov.ph/",
+    "/government/directory",
+    "/services",
   ])
     assert.ok(hrefs.has(href), `missing ${href}`);
   assert.deepEqual(

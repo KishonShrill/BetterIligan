@@ -16,6 +16,9 @@ export { HOW_ILIGAN_WORKS_PATH };
 
 const LGC = "https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html";
 const BLGF = "https://blgf.gov.ph/lgu-fiscal-data/";
+const CONSTITUTION = "https://lawphil.net/consti/cons1987.html";
+const PSGC_BARANGAYS =
+  "https://psa.gov.ph/classification/psgc/barangays/1030900000";
 
 const rawLessons = [
   {
@@ -32,7 +35,7 @@ const rawLessons = [
       },
       {
         labelKey: "l1-src-3",
-        href: "https://psa.gov.ph/classification/psgc/barangays/1030900000",
+        href: PSGC_BARANGAYS,
         kind: "official",
       },
       { labelKey: "l1-ours-1", href: "/iligan/city-officials", kind: "ours" },
@@ -57,6 +60,106 @@ const rawLessons = [
     titleKey: "lesson-3-title",
     cardKey: "lesson-3-card",
     sources: [],
+  },
+  {
+    slug: "how-a-city-law-is-made",
+    number: 4,
+    titleKey: "lesson-4-title",
+    cardKey: "lesson-4-card",
+    sources: [
+      { labelKey: "l4-src-1", href: LGC, kind: "official" },
+      { labelKey: "l4-src-2", href: LGC, kind: "official" },
+      {
+        labelKey: "l4-ours-1",
+        href: "/transparency/resolutions",
+        kind: "ours",
+      },
+    ],
+  },
+  {
+    slug: "your-barangay",
+    number: 5,
+    titleKey: "lesson-5-title",
+    cardKey: "lesson-5-card",
+    sources: [
+      { labelKey: "l5-src-1", href: LGC, kind: "official" },
+      { labelKey: "l1-src-3", href: PSGC_BARANGAYS, kind: "official" },
+      { labelKey: "l5-ours-1", href: "/iligan/barangays", kind: "ours" },
+    ],
+  },
+  {
+    slug: "how-you-vote",
+    number: 6,
+    titleKey: "lesson-6-title",
+    cardKey: "lesson-6-card",
+    sources: [
+      {
+        labelKey: "l6-src-1",
+        href: "https://lawphil.net/statutes/repacts/ra1996/ra_8189_1996.html",
+        kind: "official",
+      },
+      { labelKey: "l6-src-2", href: CONSTITUTION, kind: "official" },
+      {
+        labelKey: "l6-src-3",
+        href: "https://lawphil.net/statutes/repacts/ra2007/ra_9369_2007.html",
+        kind: "official",
+      },
+      {
+        labelKey: "l6-src-4",
+        href: "https://comelec.gov.ph/",
+        kind: "official",
+      },
+      { labelKey: "l6-ours-1", href: "/iligan/city-officials", kind: "ours" },
+    ],
+  },
+  {
+    slug: "where-iligan-fits",
+    number: 7,
+    titleKey: "lesson-7-title",
+    cardKey: "lesson-7-card",
+    sources: [
+      { labelKey: "l7-src-1", href: CONSTITUTION, kind: "official" },
+      { labelKey: "l7-src-2", href: LGC, kind: "official" },
+      {
+        labelKey: "l7-src-3",
+        href: "https://lawphil.net/statutes/repacts/ra2009/ra_9724_2009.html",
+        kind: "official",
+      },
+      {
+        labelKey: "l7-src-4",
+        href: "https://psa.gov.ph/classification/psgc/cities/1000000000",
+        kind: "official",
+      },
+      { labelKey: "l7-ours-1", href: "/government/directory", kind: "ours" },
+      { labelKey: "l7-ours-2", href: "/iligan/city-stats", kind: "ours" },
+    ],
+  },
+  {
+    slug: "your-rights-at-city-hall",
+    number: 8,
+    titleKey: "lesson-8-title",
+    cardKey: "lesson-8-card",
+    sources: [
+      {
+        labelKey: "l8-src-1",
+        href: "https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",
+        kind: "official",
+      },
+      {
+        labelKey: "l8-src-2",
+        href: "https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html",
+        kind: "official",
+      },
+      { labelKey: "l8-src-3", href: CONSTITUTION, kind: "official" },
+      {
+        labelKey: "l8-src-4",
+        href: "https://lawphil.net/executive/execord/eo2016/eo_6_2016.html",
+        kind: "official",
+      },
+      { labelKey: "l8-src-5", href: "https://arta.gov.ph/", kind: "official" },
+      { labelKey: "l8-ours-1", href: "/services", kind: "ours" },
+      { labelKey: "l8-ours-2", href: "/government/departments", kind: "ours" },
+    ],
   },
 ];
 
@@ -125,7 +228,9 @@ export function lessonHref(slug: LessonSlug): string {
   return `${HOW_ILIGAN_WORKS_PATH}/${slug}`;
 }
 
-export function getLesson(number: 1 | 2 | 3): Lesson {
+export type LessonNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+
+export function getLesson(number: LessonNumber): Lesson {
   return lessons.find((l) => l.number === number)!;
 }
 
@@ -133,7 +238,20 @@ export function nextLesson(number: number): Lesson | undefined {
   return lessons.find((l) => l.number === number + 1);
 }
 
-/** Every link on the four pages, for checks. */
+/** The card a lesson shows for the one after it, if any. */
+export function nextTeaser(number: number) {
+  const next = nextLesson(number);
+  return next
+    ? {
+        number: next.number,
+        titleKey: next.titleKey,
+        cardKey: next.cardKey,
+        href: lessonHref(next.slug),
+      }
+    : undefined;
+}
+
+/** Every link on the How Iligan works pages, for checks. */
 export function allCivicsLinks(): CivicsLink[] {
   return [
     ...lessons.flatMap((l) => l.sources),

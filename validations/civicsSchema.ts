@@ -4,6 +4,11 @@ export const LESSON_SLUGS = [
   "who-runs-iligan",
   "where-the-money-goes",
   "check-your-officials",
+  "how-a-city-law-is-made",
+  "your-barangay",
+  "how-you-vote",
+  "where-iligan-fits",
+  "your-rights-at-city-hall",
 ] as const;
 
 export const CivicsLinkSchema = z
@@ -22,7 +27,7 @@ export const CivicsLinkSchema = z
 
 export const LessonSchema = z.object({
   slug: z.enum(LESSON_SLUGS),
-  number: z.number().int().min(1).max(3),
+  number: z.number().int().min(1).max(8),
   titleKey: z.string().min(1),
   cardKey: z.string().min(1),
   sources: z.array(CivicsLinkSchema),
